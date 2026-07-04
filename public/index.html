@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloony — The Ultimate Multi-Cloud Orchestrator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient background glows -->
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-container">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Cloony</span>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#terminal">Terminal</a>
+        <a href="#infrastructure">Scale</a>
+      </nav>
+      <a href="#subscribe" class="btn btn-secondary">Get Access</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="badge">Next-Gen Orchestration</div>
+        <h1>Deploy anything, <span class="text-gradient">anywhere</span>, in seconds.</h1>
+        <p class="subtitle">Cloony bridges the gap between self-hosted control and cloud-scale simplicity. Connect your servers and watch the magic happen.</p>
+        <div class="hero-actions">
+          <a href="#subscribe" class="btn btn-primary">Start Deploying</a>
+          <a href="#terminal" class="btn btn-tertiary">See Command Line</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-val">100ms</span>
+            <span class="stat-lbl">Latency</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val">99.9%</span>
+            <span class="stat-lbl">Uptime</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val">0-Config</span>
+            <span class="stat-lbl">Setup</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mock Terminal -->
+      <div class="hero-visual" id="terminal">
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="terminal-title">cloony@orchestrator:~</div>
+          </div>
+          <div class="terminal-body" id="terminal-body">
+            <div class="term-line"><span class="prompt">$</span> cloony deploy --project movies-website</div>
+            <div class="term-line loading">Connecting to remote servers...</div>
+            <!-- Dynamic terminal lines will inject here -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Unmatched Power</span>
+        <h2>Orchestrate your cloud like a pro</h2>
+        <p>No complex YAML configurations. No complicated networking setup. Just absolute simplicity.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">☁️</div>
+          <h3>Multi-Cloud Deploy</h3>
+          <p>Easily target AWS, Hetzner, DigitalOcean, or your local machine with a single unified dashboard.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Secure by Default</h3>
+          <p>Automatic SSL certificates, isolated Docker networks, and encrypted environment variables.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Git-Push Triggers</h3>
+          <p>Connect your GitHub or GitLab repositories. Push code, and Cloony rebuilds and updates automatically.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Live Logs & Metrics</h3>
+          <p>Watch system logs and resource utilization stats stream in real-time, right from your console.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Newsletter/Call to Action -->
+  <section class="subscribe" id="subscribe">
+    <div class="container subscribe-container">
+      <div class="subscribe-card">
+        <h2>Ready to build the future?</h2>
+        <p>Join the alpha waitlist to get early access to Cloony Cloud and host your first 3 projects free.</p>
+        <form class="subscribe-form" id="subscribe-form">
+          <input type="email" id="email-input" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn-primary">Request Access</button>
+        </form>
+        <div class="form-message" id="form-message"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-left">
+        <div class="logo">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">Cloony</span>
+        </div>
+        <p>Simplifying cloud infrastructure for developers everywhere.</p>
+      </div>
+      <div class="footer-right">
+        <p>&copy; 2026 Cloony Inc. Powered by Coolify.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
